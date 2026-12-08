@@ -3,7 +3,7 @@ layout: post
 title: "Cara daftar KanColle di Android"
 date: 2026-12-08 16:13:07 +0700
 categories: tutorial
-thumbnail: assets/imgs/cara_bermain_kancolle_di_android/thumbnail.jpg
+thumbnail: assets/imgs/cara_bermain_kancolle_di_android/thumbnail_v2.jpg
 ---
 
 Tutorial ini adalah bagaimana cara daftar akun DMM lalu membuat akun KanColle. Ikuti step - step di bawah dengan teliti!
